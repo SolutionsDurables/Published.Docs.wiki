@@ -9,6 +9,7 @@ Modèles, exemples, et même discussions et réflexions sur les outils et les so
   * exemple faîtière
   * [PV AG constitutive](https://github.com/SolutionsDurables/Published.Docs/blob/master/PV-constitutive.md)
 
+* Comité, [PV comité](https://github.com/SolutionsDurables/Published.Docs/blob/master/PV-comite.md)
 * AG, Assemblée Générale
   * [Convocation à une AG](https://github.com/SolutionsDurables/Published.Docs/blob/master/CONVOC-AG.md)
   * [PV AG](https://github.com/SolutionsDurables/Published.Docs/blob/master/PV-assemblee.md)
